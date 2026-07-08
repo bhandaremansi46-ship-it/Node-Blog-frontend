@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+ 
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" integrity="sha384-xOolHFLEh07PJGoPkLv1IbcEPTNtaed2xpHsD9ESMhqIYd0nLMwNLD69Npy4HI+N" crossorigin="anonymous">
+</head>
+<body>
+    <div class="container">
+        <div class="row">
+            <div class="col-md-6 offset-md-3">
+               <div class="card">
+                <div class="card-body">
+                     <form action="" id="BlogForm">
+                    <div class="form-group">
+                        <label for="BlogTitle"></label>
+                        <input type="
+                        text" id="BlogTitle" class="form-control" placeholder="BlogTitle" >
+                    </div>
+                    <div class="form-group">
+                        <label for="BlogDescription"></label>
+                        <textarea name="BlogDescription" id="BlogDescription" placeholder="BlogDescription"></textarea>
+                    </div>
+
+                    <button class="btn btn-outline-primary " id="AddBlogBtn">Add Blog</button>
+                       <button type="button" class="btn btn-outline-success d-none" id="UpdateBlogBtn">Update Blog</button>
+                </form>
+                </div>
+               </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container mt-5">
+        <div class="row" id="blogContainer">
+            <!-- <div class="col-md-4 mb-4 pt-5" id="${blog.BlogId}">
+
+    <div class="card shadow-sm h-100">
+
+        <div class="card-body">
+
+            <h5>${blog.BlogTitle}</h5>
+
+            <p class="card-text text-muted">
+                ${blog.BlogDescription}
+            </p>
+
+           
+
+        </div>
+        <div class="card-footer d-flex justify-content-between">
+
+            <button class="btn btn-danger delete-btn" data-id="${blog.id}">Delete</button>
+             <button class="btn btn-primary edit-btn" data-id="${blog.id}">Edit</button>
+            
+        </div>
+
+    </div>
+
+</div> -->
+
+        </div>
+    </div>
+
+    <div class="spinner d-none" id="spinner">
+        <div class="spinner-border text-primary" role="status">
+  <span class="sr-only">Loading...</span>
+</div>
+    </div>
+    
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="./assets/js/app.js"> </script>
+</body>
+</html>
