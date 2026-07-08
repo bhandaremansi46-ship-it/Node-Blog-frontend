@@ -7,7 +7,7 @@ const AddBlogBtn = document.getElementById('AddBlogBtn')
 const UpdateBlogBtn = document.getElementById('UpdateBlogBtn')
 const spinner = document.getElementById("spinner");
 
-const BASE_URL = `http://3.109.213.31:3000/blogs`
+const BASE_URL = `${import.meta.env.VITE_API_URL}/blogs`;
 let blogArray=[]
 
 function snackbar(msg,icon){
